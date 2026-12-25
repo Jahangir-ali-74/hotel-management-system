@@ -1,0 +1,8 @@
+.idea/
+out/
+*.class
+*.iml
+.env
+.DS_Store
+Thumbs.db
+.vscode/settings.json
